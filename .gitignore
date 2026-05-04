@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+
+# Flutter app
+lodge_app/.dart_tool/
+lodge_app/build/
+lodge_app/.flutter-plugins
+lodge_app/.flutter-plugins-dependencies
+lodge_app/.idea/
+
+# Gradle backend
+lodge_backend/.gradle/
+lodge_backend/build/
+
